@@ -1,0 +1,20 @@
+Create AWS account
+How to Choose Region?
+  Complaince - Some appliances may be deployed only in EU region based on law
+  Proximity - Based on customer location.
+  Available Services in a Region
+  Price
+Each Region has multiple zones (min 3, max 6)
+
+Global Service - Available on all regions
+
+IAM: Users & Groups
+Group only contains users not groups
+Users can be part of multiple groups
+
+IAM: Permissions
+users or Groups can be assigned JSON document called policies
+User and group level perm
+Least privilige principle
+
+Create User such that you do not work with Root account
